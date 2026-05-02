@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/index.css" />
+  </head>
+  <body>
+    <div class="main">
+      <input type="checkbox" id="chk" aria-hidden="true" />
+
+      <!-- LOGIN comes first now -->
+      <div class="login">
+        <form id="loginForm">
+          <label for="chk" aria-hidden="true">Login</label>
+          <input id="loginEmail" type="email" name="email" placeholder="Email" required="" />
+          <input
+          id="loginPassword"
+            type="password"
+            name="pswd"
+            placeholder="Password"
+            required=""
+          />
+          <button>Login</button>
+          <div
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              font-size: 15px;
+            "
+          >
+            <p>Forgotten password?</p>
+          </div>
+          <p
+            style="
+              color: rgba(92, 8, 157, 0.527);
+              margin-left: 60px;
+              margin-top: -20px;
+            "
+          >
+            Don't have an account?
+            <label for="chk" class="showSignup">Sign up</label>
+          </p>
+        </form>
+      </div>
+
+      <!-- SIGN UP goes below -->
+      <div class="signup">
+        <form id="signupForm">
+          <label for="chk" aria-hidden="true">Sign up</label>
+          <input id="signupUsername" type="text" name="txt" placeholder="User name" required="" />
+          <input id="signupEmail" type="email" name="email" placeholder="Email" required="" />
+          <input id="signupMobile" type="number" name="broj" placeholder="Mobile" required="" />
+          <input
+             id="signupPassword"
+            type="password"
+            name="pswd"
+            placeholder="Password"
+            required=""
+          />
+          <button>Sign up</button>
+          <p
+            style="
+              color: rgba(92, 8, 157, 0.527);
+              margin-left: 80px;
+              font-size: 15px;
+              margin-top: 20px;
+            "
+          >
+            Already have an account?
+            <label
+              for="chk"
+              class="showLogin"
+              style="font-size: 18px; margin-top: 10px; margin-right: 120px"
+              >Login</label
+            >
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <script src="../js/index.js"></script>
+  </body>
+</html>

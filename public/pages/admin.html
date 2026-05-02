@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+ 
+  <link rel="stylesheet" href="../css/admin.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+  <div class="sidebar">
+    <h2 style="color: rgb(73, 209, 164);"><i class="fa-regular fa-circle-user"></i> AJITH A </h2>
+    <ul>
+      <li id="logoutBtn" onclick="confirmLogout()"><i class="fa-solid fa-right-from-bracket"></i> LOGOUT</li>
+
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <div class="header">
+      <h1>USER MANAGEMENT</h1>
+      <input id="searchInput" style="width: 520px;height: 32px;margin-right: -320px;border-radius: 115px solid grey;" type="text" placeholder="Search here...."><span style="padding:6px 12px; background:#0d6efd; color:#fff; border-radius:4px; cursor:pointer;">Search</span>
+    </div>
+
+    <div class="user-form">
+      <input type="text" placeholder="Username" id="username" />
+      <input type="email" placeholder="Email" id="email" />
+      <input type="text" placeholder="number" id="mobile" />
+      <button id="addUserBtn">Add User</button>
+    </div>
+    
+
+    <table class="user-table">
+      <thead id="userTableHead">
+        <tr>
+          <th>ID</th>
+          <th>Username</th>
+          <th>Email</th>
+          <th>Mobile</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="userTableBody">
+
+      </tbody>
+      
+    </table>
+  </div>
+  <script src="../js/admin.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+</body>
+</html>
